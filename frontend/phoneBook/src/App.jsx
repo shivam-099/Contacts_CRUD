@@ -18,7 +18,7 @@ const App = () => {
     fetch(`http://127.0.0.1:8000/api/persons/${id}/`,{
       method:"DELETE"
     }).then(resp => setRefresh(!refresh));
-  }
+  } 
 
   const newContact = (firstName ,surName, number, email, address) => {
     fetch("http://127.0.0.1:8000/api/persons/",{

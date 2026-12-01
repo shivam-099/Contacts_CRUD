@@ -2,6 +2,7 @@ import { FaRegCircleUser } from "react-icons/fa6";
 import { Link, useParams } from "react-router";
 
 const Details = ({data}) => {
+
     const { id } = useParams();
     const selectedPerson = data.find (
         (item) => item.id === Number(id)
@@ -16,7 +17,7 @@ const Details = ({data}) => {
         <div className="flex flex-col items-center justify-center space-y-5">
             <div className="bg-blue-100/50 w-full rounded-xl">
                 <div className="h-36 flex items-center justify-center">
-                    <FaRegCircleUser className="text-5xl text-blue-500"/>
+                    <img className="h-20 w-auto rounded-full" src={selectedPerson?.image} alt={selectedPerson.firstName.charAt(0).toUpperCase()} />
                 </div>
             </div>
             <table className="bg-blue-100/50 rounded-xl w-full">
