@@ -7,7 +7,7 @@ const Card = ({data}) => {
       {
         data.map((person, index) => (
           <div key={index} className="flex items-center justify-between px-2 border rounded-xl py-2 px-3 mb-3">
-              <Link className="flex items-center gap-5">
+              <Link to="/details" className="flex items-center gap-5">
                 <div className="py-2.5 px-4 rounded-full bg-blue-500 flex items-center justify-center text-white font-bold">
                   {person.firstName.charAt(0).toUpperCase()}
                 </div>

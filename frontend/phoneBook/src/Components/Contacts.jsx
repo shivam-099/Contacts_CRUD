@@ -1,7 +1,7 @@
 import Header from "./Header";
 import Search from "./Search";
 import Card from "./Card";
-import Add from "./Add";
+import Footer from "./Footer";
 
 const Contacts = ({data}) => {
   return (
@@ -18,7 +18,7 @@ const Contacts = ({data}) => {
         </div>
 
         <div className="fixed bottom-0 w-full">
-            <Add />
+            <Footer />
         </div>
         
     </div>
