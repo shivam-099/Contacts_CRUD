@@ -36,7 +36,7 @@ const App = () => {
       <Routes>
         <Route path="/" element={<Contacts data={contact} />} />
         <Route path="/add-new" element={<AddNew onSave={newContact} />} />
-        <Route path="/details" element={<Details />} />
+        <Route path="/details/:id" element={<Details data={contact} />} />
       </Routes>
     </div>
   )
