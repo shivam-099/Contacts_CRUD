@@ -3,7 +3,7 @@ import { MdAdd } from "react-icons/md";
 import { Link } from "react-router";
 
 const AddNew = ({onSave}) => {
-  const[image,setImage] = useState("");
+  // const[image,setImage] = useState("");
   const[firstName,setFirstName] = useState("");
   const[surName,setSurName] = useState("");
   const[number,setNumber] = useState("");
@@ -12,7 +12,7 @@ const AddNew = ({onSave}) => {
 
   const newContact = () => {
     try {
-      onSave(image, firstName, surName, number, email, address);
+      onSave(firstName, surName, number, email, address);
     }
     catch(err) {
       alert("something went wrong !");
@@ -22,7 +22,7 @@ const AddNew = ({onSave}) => {
   }
 
   const clearForm = () => {
-    setImage("");
+    // setImage("");
     setFirstName("");
     setSurName("");
     setNumber("");
@@ -33,18 +33,18 @@ const AddNew = ({onSave}) => {
   return (
     <div className="h-screen px-7 ">
 
-      <div className="h-32 flex flex-col items-center justify-center">
+      <div className="h-48 flex flex-col items-center justify-center">
         <MdAdd className="text-5xl rounded-full p-2 bg-blue-600 text-white "/>
         <p className="text-xl font-bold text-gray-600 pt-3">Add New Contact</p>
       </div>
 
       <section className="flex flex-col gap-3.5">
 
-        <div className="flex items-center gap-3 justify-between">
+        {/* <div className="flex items-center gap-3 justify-between">
           <label className="text-md font-semibold text-gray-600 py-2">Image :</label>
           <input type="file" placeholder="Enter Full Name" id="image" accept="image/*"
     onChange={(e) => setImage(e.target.files[0])} className="w-[225px] text-md border rounded-md px-4 py-2 outline-none text-gray-700"/>
-        </div>
+        </div> */}
 
         <div className="flex items-center gap-3 justify-between">
           <label className="text-md font-semibold text-gray-600 py-2">Name<span className="text-rose-300">*</span> :</label>

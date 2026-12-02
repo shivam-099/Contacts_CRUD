@@ -20,36 +20,32 @@ const Details = ({data, onDelete}) => {
         <div className="flex flex-col items-center justify-center space-y-5">
             <div className="bg-blue-100/50 w-full rounded-xl">
                 <div className="h-28 flex items-center justify-center text-white font-bold">
-                  {selectedPerson?.image ? (
-                    <img src={selectedPerson?.image} alt={selectedPerson?.firstName} className="w-16 h-16 rounded-full object-cover" />
-                  ) : (
-                    <div className="w-12 h-12 rounded-full bg-blue-500 flex items-center justify-center text-white font-bold">
-                      {selectedPerson?.firstName.charAt(0).toUpperCase()}
-                    </div>
-                  )}
+                  <div className="w-12 h-12 rounded-full bg-blue-500 flex items-center justify-center text-white font-bold">
+                    {selectedPerson?.firstName.charAt(0).toUpperCase()}
                 </div>
+            </div>
             </div>
             <table className="bg-blue-100/50 rounded-xl w-full">
                 <div className="p-10 text-xl flex flex-col gap-4">
                     <tr className="flex justify-between">
                         <th className="text-gray-700 text-lg">Name :</th>
-                        <td className="font-semibold text-left">{selectedPerson?.firstName}</td>
+                        <td className="font-semibold text-end w-2/3 truncate">{selectedPerson?.firstName}</td>
                     </tr>
                     <tr className="flex justify-between">
                         <th className="text-gray-700 text-lg">Surname :</th>
-                        <td className="font-semibold text-left">{selectedPerson?.surName}</td>
+                        <td className="font-semibold text-end">{selectedPerson?.surName}</td>
                     </tr>
                     <tr className="flex justify-between">
                         <th className="text-gray-700 text-lg">Number :</th>
-                        <td className="font-semibold text-left">{selectedPerson?.number}</td>
+                        <td className="font-semibold text-end">{selectedPerson?.number}</td>
                     </tr>
                     <tr className="flex justify-between">
                         <th className="text-gray-700 text-lg">Email :</th>
-                        <td className="font-semibold text-left">{selectedPerson?.email}</td>
+                        <td className="font-semibold text-end w-2/3 truncate">{selectedPerson?.email}</td>
                     </tr>
                     <tr className="flex justify-between">
                         <th className="text-gray-700 text-lg">Address :</th>
-                        <td className="font-semibold text-left">{selectedPerson?.address}</td>
+                        <td className="font-semibold text-end w-2/3 truncate">{selectedPerson?.address}</td>
                     </tr>
                 </div>
             </table>
