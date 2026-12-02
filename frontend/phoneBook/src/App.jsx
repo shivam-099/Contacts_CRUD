@@ -20,10 +20,10 @@ const App = () => {
     }).then(resp => setRefresh(!refresh));
   } 
 
-  const newContact = (firstName ,surName, number, email, address) => {
+  const newContact = (image, firstName ,surName, number, email, address) => {
     fetch("http://127.0.0.1:8000/api/persons/",{
       method:"POST",
-      body:JSON.stringify({firstName,surName,number,email,address}),
+      body:JSON.stringify({image,firstName,surName,number,email,address}),
       headers:{
         "Content-Type" : "application/json"
       }
@@ -36,7 +36,7 @@ const App = () => {
       <Routes>
         <Route path="/" element={<Contacts data={contact} />} />
         <Route path="/add-new" element={<AddNew onSave={newContact} />} />
-        <Route path="/details/:id" element={<Details data={contact} />} />
+        <Route path="/details/:id" element={<Details data={contact} onDelete={handleDelete} />} />
       </Routes>
     </div>
   )
