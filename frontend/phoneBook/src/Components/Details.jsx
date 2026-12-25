@@ -25,8 +25,9 @@ const Details = ({data, onDelete}) => {
                 </div>
             </div>
             </div>
-            <table className="bg-blue-100/50 rounded-xl w-full">
-                <div className="p-10 text-xl flex flex-col gap-4">
+            <div className="text-xl">
+                <table className="bg-blue-100/50 rounded-xl w-full">
+                <div className="p-5 space-y-3">
                     <tr className="flex justify-between">
                         <th className="text-gray-700 text-lg">Name :</th>
                         <td className="font-semibold text-end w-2/3 truncate">{selectedPerson?.firstName}</td>
@@ -48,7 +49,8 @@ const Details = ({data, onDelete}) => {
                         <td className="font-semibold text-end w-2/3 truncate">{selectedPerson?.address}</td>
                     </tr>
                 </div>
-            </table>
+                </table>
+            </div>
             <div className="w-full ">
                 <button onClick={() => handleDelete(selectedPerson.id)} className="bg-rose-400 hover:bg-rose-500 py-2.5 w-full rounded-lg text-white font-bold">Delete Contact </button>
                 <Link to="/">
